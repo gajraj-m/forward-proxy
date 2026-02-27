@@ -1,0 +1,15 @@
+# Example configuration file for forbidden hosts
+# One domain per line
+# Lines starting with # are ignored
+# Supports exact and subdomain matching
+
+# Social Media
+# facebook.com
+# twitter.com
+# instagram.com
+
+# Streaming
+# youtube.com
+# netflix.com
+
+# Add your blocked domains below:

@@ -1,0 +1,15 @@
+# Example configuration file for banned keywords
+# One word or phrase per line
+# Lines starting with # are ignored
+# Case-insensitive matching
+# Only applies to HTTP traffic (HTTPS is encrypted)
+
+# Gambling
+# casino
+# gambling
+# poker
+
+# Adult content
+# (add keywords as needed)
+
+# Add your banned keywords below:
